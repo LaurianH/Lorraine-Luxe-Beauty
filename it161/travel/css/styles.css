@@ -1,0 +1,290 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f6f2dc;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #222;
+}
+
+#wrapper {
+    width: 940px;
+    margin: 20px auto;
+}
+
+header {
+    margin-bottom: 10px;
+}
+
+#logo {
+    display: block;
+    width: 170px;
+    height: auto;
+}
+
+nav {
+    height: 50px;
+    line-height: 50px;
+    background: #e8edf1;
+    margin-bottom: 20px;
+}
+
+nav ul {
+    list-style: none;
+    overflow: hidden;
+}
+
+nav li {
+    float: left;
+    width: 20%;
+    text-align: center;
+}
+
+nav a {
+    display: block;
+    text-decoration: none;
+    color: #c98a1a;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background: #2f90df;
+    color: #fff;
+}
+
+.home li:nth-child(1) a,
+.about li:nth-child(2) a,
+.tours li:nth-child(3) a,
+.promos li:nth-child(4) a,
+.contact li:nth-child(5) a {
+    background: #2f90df;
+    color: #fff;
+}
+
+#hero img {
+    width: 940px;
+    height: 300px;
+    display: block;
+}
+
+main {
+    width: 580px;
+    float: left;
+}
+
+aside {
+    width: 340px;
+    float: right;
+    background: #d89a1f;
+    padding: 15px;
+}
+
+.plain-aside {
+    background: transparent;
+    padding: 0;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+main img {
+    margin: 15px 0 20px 0;
+}
+
+figure {
+    margin: 20px 0;
+}
+
+figcaption {
+    background: #111;
+    color: #fff;
+    font-size: 0.875em;
+    padding: 8px;
+    font-style: italic;
+    text-align: center;
+}
+
+.staff-card figcaption {
+    background: none;
+    color: #f3e4a0;
+    padding: 8px 0 0 0;
+    font-style: italic;
+}
+
+h1,
+h2,
+h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.2;
+    margin-bottom: 12px;
+}
+
+h1 {
+    color: #c98a1a;
+    font-size: 3em;
+    font-weight: normal;
+}
+
+h2 {
+    color: #111;
+    font-size: 2.5em;
+}
+
+h3 {
+    color: #fff;
+    font-size: 2em;
+    font-weight: bold;
+}
+
+p {
+    margin-bottom: 20px;
+    line-height: 1.5;
+    font-size: 1em;
+}
+
+aside p {
+    font-size: 0.95em;
+    line-height: 1.6;
+}
+
+.tour-list {
+    list-style: none;
+    margin: 10px 0 40px 0;
+}
+
+.tour-list li {
+    border: 1px solid #ddd;
+    padding: 12px 15px;
+    margin-bottom: 8px;
+    background: #f7f7f7;
+}
+
+.tour-list a {
+    text-decoration: none;
+    color: #7da2c3;
+    font-weight: bold;
+}
+
+.promo-row {
+    overflow: hidden;
+    margin-bottom: 35px;
+}
+
+.promo-card {
+    text-align: center;
+}
+
+.promo-card.third {
+    width: 300px;
+    float: left;
+    margin-right: 20px;
+}
+
+.promo-card.half {
+    width: 460px;
+    float: left;
+    margin-right: 20px;
+    text-align: left;
+}
+
+.promo-card.last {
+    margin-right: 0;
+}
+
+.promo-card img {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.promos h3 {
+    color: #444;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.readmore {
+    color: #7da2c3;
+    font-style: italic;
+    text-decoration: none;
+}
+
+form {
+    margin-top: 20px;
+}
+
+fieldset {
+    border: 1px solid #ccc;
+    padding: 20px;
+}
+
+legend {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.3em;
+    color: #c98a1a;
+    padding: 0 8px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1em;
+}
+
+textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+input[type="submit"] {
+    background: #2f90df;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background: #1f6fb1;
+}
+
+footer {
+    clear: both;
+    height: 50px;
+    line-height: 50px;
+    border-top: 1px dotted #666;
+    font-size: 0.9em;
+    margin-top: 20px;
+}
+
+footer ul {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+}
+
+footer li {
+    margin-left: 20px;
+}
+
+footer a {
+    color: #222;
+    text-decoration: underline;
+}

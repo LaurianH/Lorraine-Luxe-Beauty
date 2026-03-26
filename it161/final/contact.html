@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact | Lorraine's Luxe Beauty</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div id="top"></div>
+
+<div id="wrapper">
+
+<header>
+<a href="index.html">
+<img src="images/logo.png" alt="Lorraine's Luxe Beauty Logo" class="logo-img">
+</a>
+</header>
+
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li class="nav-divider">♥</li>
+<li><a href="about.html">About</a></li>
+<li class="nav-divider">♥</li>
+
+<li class="dropdown">
+<a href="services.html">Services</a>
+<ul class="dropdown-menu">
+<li><a href="services.html">Makeup Services</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="booking.html">Book Appointment</a></li>
+</ul>
+</li>
+
+<li class="nav-divider">♥</li>
+<li><a href="gallery.html">Gallery</a></li>
+<li class="nav-divider">♥</li>
+<li><a href="booking.html">Booking</a></li>
+<li class="nav-divider">♥</li>
+<li><a href="contact.html" class="active">Contact</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+<img src="images/brushes.jpg" alt="Contact Lorraine's Luxe Beauty" class="hero-img">
+
+<div class="hero-overlay">
+<h1>Contact Lorraine</h1>
+<p class="hero-sub">BOOK YOUR BEAUTY EXPERIENCE</p>
+</div>
+
+</section>
+
+<div class="main-aside">
+
+<main class="main-580">
+
+<h2>Send a Message</h2>
+
+<p>
+Use the form below to ask questions, request services, or schedule
+a makeup appointment with Lorraine’s Luxe Beauty.
+</p>
+
+<form action="formhandler.php" method="post">
+
+<fieldset>
+
+<label>Name</label>
+<input type="text" name="name" required>
+
+<label>Email</label>
+<input type="email" name="email" required>
+
+<label>Phone</label>
+<input type="text" name="phone">
+
+<label>Select a Service</label>
+
+<select name="service">
+
+<option value="">Select One</option>
+<option value="Soft Glam">Soft Glam</option>
+<option value="Full Glam">Full Glam</option>
+<option value="Bridal Glam">Bridal Glam</option>
+<option value="Prom Makeup">Prom Makeup</option>
+<option value="Graduation Makeup">Graduation Makeup</option>
+<option value="Photoshoot Makeup">Photoshoot Makeup</option>
+<option value="Special Event Makeup">Special Event Makeup</option>
+
+</select>
+
+<label>Preferred Contact Method</label>
+
+<ul>
+<li><input type="radio" name="contact_method" value="Email"> Email</li>
+<li><input type="radio" name="contact_method" value="Phone"> Phone</li>
+</ul>
+
+<label>Additional Services</label>
+
+<ul>
+<li><input type="checkbox" name="extras[]" value="Strip Lashes"> Strip Lashes</li>
+<li><input type="checkbox" name="extras[]" value="Travel Service"> Travel Service</li>
+<li><input type="checkbox" name="extras[]" value="Bridal Trial"> Bridal Trial</li>
+<li><input type="checkbox" name="extras[]" value="Touch-Up Session"> Touch-Up Session</li>
+</ul>
+
+<label>Preferred Appointment Date</label>
+<input type="text" name="event_date">
+
+<label>Message</label>
+<textarea name="comments" rows="8" cols="40"></textarea>
+
+<input type="submit" value="Send Message">
+
+</fieldset>
+
+</form>
+
+</main>
+
+<aside class="aside-340">
+
+<h3>&#10022; Contact Details</h3>
+
+<p>Email: Lorraine.Hlungwane@Seattlecolleges.edu</p>
+<p>Phone: (206) 555-0192</p>
+<p>Location: Seattle, WA</p>
+
+<h3>&#10022; Booking Policy</h3>
+
+<p>
+Appointments must be requested in advance. Bridal and weekend bookings
+should be scheduled early to secure your date.
+</p>
+
+<h3>&#10022; Cancellation Policy</h3>
+
+<p>
+Please provide at least 24 hours notice if you need to cancel or
+reschedule your appointment.
+</p>
+
+<a href="services.html" class="aside-cta">View Services</a>
+
+</aside>
+
+</div>
+
+<div class="back-to-top">
+<a href="#top">&#8593; Back to Top</a>
+</div>
+
+<footer>
+
+<p class="footer-logo">Lorraine&#8217;s Luxe Beauty</p>
+
+<ul>
+<li>&#169; 2026 Lorraine Hlungwane</li>
+<li>Web Design by Lorraine Hlungwane</li>
+<li><a href="t&cs.html">Terms &amp; Conditions</a></li>
+
+<li>
+<a href="https://validator.w3.org/nu/?showsource=yes&doc=https%3A%2F%2Fassignments.mystudentswa.com%2Florrainehl%2Fit161%2Ffinal%2Fcontact.html" target="_blank">
+Validate HTML
+</a>
+</li>
+
+<li><a href="../index.html">Back to Portal</a></li>
+
+</ul>
+
+</footer>
+
+</div>
+
+</body>
+</html>

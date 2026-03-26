@@ -1,0 +1,163 @@
+/* Page background */
+body {
+  margin: 0;
+  padding: 0;
+  background: url("../images/bg.png") repeat-y center top;
+  background-color: #000;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+/* Wrapper */
+#wrapper {
+  max-width: 860px;
+  margin: 0 auto;
+  background: #f5efe3;
+  border: 1px solid #9aa;
+  padding: 20px;
+}
+
+/* Header */
+header {
+  background: #9fc9d6;
+  border: 1px solid #6e9cab;
+  padding: 10px 0 0;
+  overflow: hidden;
+}
+
+#logo {
+  float: left;
+  margin-right: 12px;
+}
+
+#logo img {
+  width: 70px;
+  height: auto;
+  display: block;
+}
+
+header h1 {
+  margin: 10px 0;
+  font-size: 42px;
+  font-weight: bold;
+  color: #1a1a1a;
+}
+
+/* Nav bar */
+nav {
+  background: #6b4a3d;
+  margin: 10px -10px 0 -10px;
+  padding: 10px 0;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav li {
+  display: inline-block;
+  margin: 0 35px;
+}
+
+nav a {
+  color: #111;
+  text-decoration: none;
+  font-weight: bold;
+  letter-spacing: 1px;
+  padding: 6px 10px;
+}
+
+nav a.active {
+  text-decoration: underline;
+}
+
+/* Layout: main + aside floats */
+main {
+  float: left;
+  width: 560px;
+  padding: 15px;
+  box-sizing: border-box;
+}
+
+aside {
+  float: right;
+  width: 230px;
+  padding: 15px;
+  box-sizing: border-box;
+  background: #dde3e6;
+  border: 1px solid #b9c2c7;
+  margin-top: 15px;
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 34px;
+}
+
+h3 {
+  margin-top: 0;
+}
+
+/* Images */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.img-right {
+  float: right;
+  width: 260px;
+  margin: 0 0 12px 15px;
+  border: 6px solid #e6dfd2;
+}
+
+.img-left-bottom {
+  float: left;
+  width: 260px;
+  margin: 12px 15px 12px 0;
+  border: 6px solid #e6dfd2;
+}
+
+.img-big {
+  display: block;
+  max-width: 520px;
+  width: 100%;
+  margin: 10px auto 15px;
+  border: 8px solid #e6dfd2;
+  box-sizing: border-box;
+}
+
+/* Text */
+p {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 12px;
+}
+
+/* Clear helper */
+.clear {
+  clear: both;
+}
+
+/* Footer */
+footer {
+  clear: both;
+  margin-top: 20px;
+  background: #d7dfe2;
+  border: 1px solid #b9c2c7;
+  padding: 10px;
+  text-align: center;
+}
+
+footer ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+footer li {
+  display: inline-block;
+  margin: 0 12px;
+}

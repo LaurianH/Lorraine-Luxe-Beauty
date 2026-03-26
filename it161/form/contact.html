@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact Form Homework</title>
+<link href="css/style.css" type="text/css" rel="stylesheet">
+</head>
+
+<body>
+<div id="wrapper">
+<header>
+<a href="">
+<img src="images/logo.jpg" alt="logo">
+</a>
+</header>
+
+<main>
+<h1>Contact Us Today!</h1>
+
+<form action="formhandler.php" method="post">
+<fieldset>
+
+<legend>Contact Olga</legend>
+
+<label>Name</label>
+<input type="text" name="name">
+
+<label>Email</label>
+<input type="email" name="email">
+
+<label>Gender</label>
+<ul>
+<li><input type="radio" name="gender" value="female">Female</li>
+<li><input type="radio" name="gender" value="male">Male</li>
+<li><input type="radio" name="gender" value="other">Other</li>
+</ul>   
+
+<label>Favorite Wines</label>
+<ul>
+<li><input type="checkbox" name="wines[]" value="cab">Cabernet</li>
+<li><input type="checkbox" name="wines[]" value="merlot">Merlot</li>
+<li><input type="checkbox" name="wines[]" value="malbec">Malbec</li>
+<li><input type="checkbox" name="wines[]" value="syrah">Syrah</li>  
+</ul>
+
+<label>Regions</label>
+<select name="regions">
+<option value="">Select one</option>
+<option value="nw">Northwest</option>
+<option value="sw">Southwest</option>
+<option value="mw">Midwest</option>
+<option value="so">South</option>
+<option value="ne">Northeast</option>
+</select>
+
+<label>Comments</label>
+<textarea name="comments"></textarea>
+
+<input type="submit" name="submit" value="send it!">
+
+<p><input type="reset" value="Reset"></p>
+
+</fieldset>
+</form>
+
+</main>
+
+<aside>
+<h2>This is my Wonderful Headline Three Tag!</h2>
+</aside>
+
+<aside>
+
+<p>
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent
+tempus tortor sit amet mauris blandit egestas. Sed porta blandit
+libero, nec pulvinar felis laoreet sed. Cras ullamcorper a nisl at
+posuere. Praesent condimentum facilisis est. Donec vulputate a nunc
+semper pretium.
+</p>
+
+<img src="images/wine-barrels.jpg" alt="Wine cellar barrels">
+
+</aside>
+
+<footer>
+<ul>
+<li>Copyright &copy; 2022</li>
+<li>All rights reserved</li>
+<li><a href="../index.html">Web Design by Olga</a></li>
+<li><a href="https://validator.w3.org/nu/?showsource=yes&doc=https%3A%2F%2Fassignments.mystudentswa.com%2Florrainehl%2Fit161%2Fform%2Fcontact.html">HTML Valid!</a></li>
+<li><a href="../index.html">Back to Portal</a></li>
+</ul>
+</footer>
+
+</div>
+</body>
+</html>

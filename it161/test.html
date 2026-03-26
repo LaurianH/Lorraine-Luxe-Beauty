@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Boxes Assignment</title>
+
+  <style>
+    /* Page background */
+    body {
+      margin: 0;
+      background: #d9d9d9;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    /* Main centered wrapper */
+    .wrapper {
+      width: 900px;
+      margin: 40px auto;
+      background: #d9d9d9;
+    }
+
+    /* Red header */
+    header {
+      height: 135px;
+      background: #e5392d;
+    }
+
+    /* Navigation bar */
+    nav {
+      height: 40px;
+      background: #d8841f;
+      border-bottom: 10px solid #f1d61a;
+      display: flex;
+      align-items: center;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0 30px;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    nav li {
+      width: 90px;
+      text-align: center;
+    }
+
+    /* Anchor REQUIRED for Question 2 */
+    nav a {
+      display: block;
+      padding: 6px 0;
+      text-decoration: none;
+      color: #2b1b00;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    /* Hover effect */
+    nav a:hover {
+      background: #000;
+      color: #f1d61a;
+    }
+
+    /* Yellow area around boxes */
+    .boxes-area {
+      background: #f1d61a;
+      padding: 18px;
+      box-sizing: border-box;
+      border-bottom: 10px solid #f1d61a;
+    }
+
+    /* Boxes container */
+    .boxes {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    /* Individual boxes */
+    .box {
+      width: 195px;
+      height: 175px;
+      background: #cdb28f;
+      border: 7px solid #f1d61a;
+      box-sizing: border-box;
+    }
+
+    /* Green footer bar */
+    footer {
+      height: 40px;
+      background: #2f6f1f;
+    }
+
+    /* Validation + logo area */
+    .valid-area {
+      text-align: center;
+      padding: 18px 0 0;
+    }
+
+    .valid-area a {
+      font-size: 11px;
+      color: #1a33aa;
+      text-decoration: underline;
+    }
+
+    /* Centered HTML5 logo (extra credit) */
+    .html5-logo {
+      display: block;
+      margin: 10px auto 0;
+      width: 45px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrapper">
+
+    <header></header>
+
+    <nav>
+      <ul>
+        <li><a href="#">First</a></li>
+        <li><a href="#">Second</a></li>
+        <li><a href="#">Third</a></li>
+        <li><a href="#">Fourth</a></li>
+        <li><a href="#">Fifth</a></li>
+        <li><a href="#">Sixth</a></li>
+        <li><a href="#">Seventh</a></li>
+      </ul>
+    </nav>
+
+    <div class="boxes-area">
+      <div class="boxes">
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+      </div>
+    </div>
+
+    <footer></footer>
+
+    <!-- HTML 5 Valid + logo -->
+    <div class="valid-area">
+      <!-- Replace link in Question 6 after validation -->
+       <p>
+    <a href="https://validator.w3.org/nu/" target="_blank">
+      <strong>VALID!!!</strong>
+    </a>
+  </p>
+      <img src="html5.png" alt="HTML5 Logo" class="html5-logo">
+    </div>
+
+  </div>
+</body>
+</html>
